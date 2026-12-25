@@ -117,4 +117,5 @@ period is about 33 nm, and the scan covers 4.3 nm.
 | `stray_beam.py` | All long scans against the model, and the third figure |
 | `results/`, `reference/` | Outputs of the scripts; water lines, copied from the earlier study |
 
-tidy3d reads its key from the environment variable `SIMCLOUD_APIKEY`.
+tidy3d reads its key from the environment variable `SIMCLOUD_APIKEY`. It is in `.env` at the top of the repository, which git ignores.
+Load it in Git Bash, from there, with `set -a; source .env; set +a`.
