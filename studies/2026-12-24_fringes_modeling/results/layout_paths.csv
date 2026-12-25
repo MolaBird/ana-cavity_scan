@@ -1,0 +1,148 @@
+kind,from,to,path_difference_mm
+back and forth,fiber of FC3,FC3,11.9
+skipping a part,fiber of FC3,FC3,0.0
+back and forth,fiber of FC3,M4,91.4
+skipping a part,fiber of FC3,M4,0.0
+skipping a part,fiber of FC3,M3,66.5
+skipping a part,fiber of FC3,BS2,106.4
+skipping a part,fiber of FC3,BX7,115.8
+skipping a part,fiber of FC3,BX7,151.9
+skipping a part,fiber of FC3,M31,160.6
+back and forth,FC3,M4,79.6
+skipping a part,FC3,M4,0.0
+skipping a part,FC3,M3,59.6
+skipping a part,FC3,BS2,105.2
+skipping a part,FC3,BX7,115.5
+skipping a part,FC3,BX7,151.5
+skipping a part,FC3,M31,160.4
+back and forth,M4,M3,143.7
+skipping a part,M4,M3,0.0
+skipping a part,M4,BS2,91.2
+skipping a part,M4,BX7,113.6
+skipping a part,M4,BX7,147.5
+skipping a part,M4,M31,159.3
+back and forth,M3,BS2,152.4
+skipping a part,M3,BS2,-0.0
+skipping a part,M3,BX7,-0.0
+skipping a part,M3,BX7,41.7
+skipping a part,M3,M31,43.7
+skipping a part,M3,CH1,195.6
+skipping a part,BS2,BX7,-0.0
+skipping a part,BS2,BX7,41.1
+skipping a part,BS2,M31,43.7
+skipping a part,BS2,CH1,183.5
+back and forth,BX7,BX7,49.3
+skipping a part,BX7,BX7,0.0
+skipping a part,BX7,M31,43.7
+skipping a part,BX7,CH1,125.9
+skipping a part,BX7,M26,129.6
+skipping a part,BX7,CH1,177.2
+back and forth,BX7,M31,165.5
+skipping a part,BX7,M31,0.0
+skipping a part,BX7,CH1,82.2
+skipping a part,BX7,M26,88.1
+skipping a part,BX7,CH1,131.0
+skipping a part,BX7,M35,161.2
+skipping a part,BX7,KE2,169.2
+skipping a part,M31,CH1,0.0
+skipping a part,M31,M26,0.0
+skipping a part,M31,CH1,65.3
+skipping a part,M31,M35,118.5
+skipping a part,M31,KE2,118.5
+back and forth,CH1,M26,57.6
+skipping a part,CH1,M26,0.0
+back and forth,CH1,CH1,137.2
+skipping a part,CH1,CH1,41.1
+skipping a part,CH1,M35,46.2
+skipping a part,CH1,KE2,79.3
+back and forth,M26,CH1,79.6
+skipping a part,M26,CH1,0.0
+back and forth,M26,M35,154.6
+skipping a part,M26,M35,0.0
+skipping a part,M26,KE2,54.1
+back and forth,CH1,M35,75.0
+skipping a part,CH1,M35,0.0
+back and forth,CH1,KE2,195.0
+skipping a part,CH1,KE2,36.5
+skipping a part,CH1,M32,126.3
+back and forth,M35,KE2,120.0
+skipping a part,M35,KE2,-0.0
+skipping a part,M35,M32,51.3
+skipping a part,KE2,M32,0.0
+skipping a part,M32,M28,-0.0
+skipping a part,M32,BS5,116.2
+back and forth,M28,BS5,166.4
+skipping a part,M28,BS5,0.0
+skipping a part,M28,BS4,-0.0
+skipping a part,M28,OBJ2,0.0
+back and forth,BS5,BS4,147.9
+skipping a part,BS5,BS4,-0.0
+skipping a part,BS5,OBJ2,0.0
+skipping a part,BS4,OBJ2,0.0
+back and forth,fiber of FC5,FC5,11.9
+skipping a part,fiber of FC5,FC5,0.0
+back and forth,fiber of FC5,M5,91.4
+skipping a part,fiber of FC5,M5,0.0
+skipping a part,fiber of FC5,M34,66.5
+skipping a part,fiber of FC5,BS1,106.4
+skipping a part,fiber of FC5,BX8,115.8
+skipping a part,fiber of FC5,BX8,162.0
+skipping a part,fiber of FC5,M23,162.1
+back and forth,FC5,M5,79.6
+skipping a part,FC5,M5,0.0
+skipping a part,FC5,M34,59.6
+skipping a part,FC5,BS1,105.2
+skipping a part,FC5,BX8,115.6
+skipping a part,FC5,BX8,161.9
+skipping a part,FC5,M23,162.0
+back and forth,M5,M34,143.7
+skipping a part,M5,M34,-0.0
+skipping a part,M5,BS1,91.2
+skipping a part,M5,BX8,113.7
+skipping a part,M5,BX8,160.7
+skipping a part,M5,M23,161.0
+back and forth,M34,BS1,152.4
+skipping a part,M34,BS1,0.0
+skipping a part,M34,BX8,0.0
+skipping a part,M34,BX8,42.3
+skipping a part,M34,M23,44.2
+skipping a part,BS1,BX8,0.0
+skipping a part,BS1,BX8,41.7
+skipping a part,BS1,M23,44.2
+back and forth,BX8,BX8,48.9
+skipping a part,BX8,BX8,0.0
+skipping a part,BX8,M23,44.1
+skipping a part,BX8,M29,128.2
+back and forth,BX8,M23,169.3
+skipping a part,BX8,M23,0.0
+skipping a part,BX8,M29,119.8
+skipping a part,BX8,M33,186.2
+skipping a part,BX8,KE2,197.8
+skipping a part,M23,M29,0.0
+skipping a part,M23,M33,120.5
+skipping a part,M23,KE2,120.5
+back and forth,M29,M33,154.4
+skipping a part,M29,M33,0.0
+skipping a part,M29,KE2,54.2
+back and forth,M33,KE2,120.0
+skipping a part,M33,KE2,0.0
+skipping a part,M33,M32,51.3
+skipping a part,KE2,M32,0.0
+skipping a part,M32,M28,0.0
+skipping a part,M32,BS5,117.8
+back and forth,M28,BS5,171.4
+skipping a part,M28,BS5,0.0
+skipping a part,M28,BS4,0.0
+skipping a part,M28,OBJ2,0.0
+back and forth,BS5,BS4,146.6
+skipping a part,BS5,BS4,0.0
+skipping a part,BS5,OBJ2,0.0
+back and forth,BS4,OBJ2,199.0
+skipping a part,BS4,OBJ2,0.0
+missing the chip,M28,OBJ2,109.2
+missing the chip,BS5,OBJ2,109.2
+missing the chip,BS4,OBJ2,109.2
+missing the chip,OBJ2,M28,109.2
+missing the chip,OBJ2,BS5,109.2
+missing the chip,OBJ2,BS4,109.2
+missing the chip,OBJ2,OBJ2,108.9

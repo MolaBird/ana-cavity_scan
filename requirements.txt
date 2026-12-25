@@ -3,3 +3,5 @@ scipy
 pandas      # tables, also what datman reads a .csv into
 matplotlib
 datman @ git+https://github.com/MolaBird/tool-datman.git  # data storage; `datman update` updates it
+gdstk       # layouts
+tidy3d      # FDTD on the cloud; the key goes into SIMCLOUD_APIKEY
